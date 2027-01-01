@@ -11,7 +11,7 @@ import Snowfall from "../components/Snowfall"; // 👈 ১. Snowfall কম্�
 const MainLayout = () => {
   return (
     <div>
-
+<Snowfall /> {/* 👈 ২. Snowfall কম্পোনেন্টটি এখানে ব্যবহার করুন */}
       <ScrollToTop />
       <Navigation />
       <Outlet />
