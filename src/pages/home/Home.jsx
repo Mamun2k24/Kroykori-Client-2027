@@ -19,7 +19,7 @@ const Home = () => {
     <div>
       <Helmet>
         <title>kroykori.com - Online Shopping Bangladesh</title>
-        <meta name="description" content="Aasthabank Online Shopping Bangladesh" />
+        <meta name="description" content="Kroykori Online Shopping Bangladesh" />
         <link rel="canonical" href="https://asthabank.com/" />
       </Helmet>
 

@@ -11,6 +11,6 @@ export default function DashboardLogo({
 }) {
   const { data } = useGeneralSettings();
   const { src, onError } = useLogoSource(data?.dashboardLogoUrl, fallback);
-  if (!src) return <span className="font-semibold">Aasthabank</span>;
+  if (!src) return <span className="font-semibold">Kroykori</span>;
   return <img {...imageProps} src={src} onError={onError} alt={alt} className={className} />;
 }

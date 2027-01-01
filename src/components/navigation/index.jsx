@@ -108,7 +108,7 @@ const Header = () => {
   return (
     <div ref={menuRef}>
       <Helmet>
-        <title>aasthabank</title>
+        <title>Kroykori</title>
       </Helmet>
 
       {error && (

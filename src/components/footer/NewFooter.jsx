@@ -13,6 +13,8 @@ import {
   FiChevronUp,
   FiChevronDown,
 } from "react-icons/fi";
+
+
 import { RiFacebookFill, RiYoutubeFill, RiInstagramFill } from "react-icons/ri";
 import { FaWhatsapp } from "react-icons/fa6";
 
@@ -35,12 +37,12 @@ export default function NewFooter() {
   };
 
   // 🌟 হুকের নতুন ডেটা স্ট্রাকচার অনুযায়ী ম্যাপিং
-  const company = "Aasthabank";
+  const company = "Kroykori";
   const phoneDisplay = settings?.phone || "01635-129195";
   const phoneTel = String(settings?.phone || "01635129195").replace(/\s/g, "");
   const email = settings?.email || "support@asthabank.com";
   const address = settings?.address || "Gulshan Badda Link Road, Dhaka, Bangladesh";
-  const descriptionText = settings?.description || "Aasthabank brings you trusted products, great deals, and a smooth online shopping experience — with fast support and easy ordering across Bangladesh.";
+  const descriptionText = settings?.description || "Kroykori brings you trusted products, great deals, and a smooth online shopping experience — with fast support and easy ordering across Bangladesh.";
   const openHours = settings?.openTime || "Sat-Thu (9.00AM - 10.00PM)";
 
   // 🌟 হোয়াটসঅ্যাপ লিঙ্কের সঠিক ফরম্যাটিং
@@ -63,9 +65,9 @@ export default function NewFooter() {
   };
 
   const SOCIALS = {
-    facebookPage: settings?.facebookUrl || "https://web.facebook.com/Aasthabankbd",
+    facebookPage: settings?.facebookUrl || "https://web.facebook.com/Kroykoribd",
     youtube: settings?.youtubeUrl || "#",
-    instagram: settings?.instagramUrl || "https://www.instagram.com/Aasthabankbd",
+    instagram: settings?.instagramUrl || "https://www.instagram.com/Kroykoribd",
     whatsapp: whatsappLink,
   };
 
